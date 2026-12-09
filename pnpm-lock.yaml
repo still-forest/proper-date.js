@@ -192,8 +192,8 @@ importers:
         specifier: 2.5.15
         version: 2.5.15
       '@still-forest/biomejs-config':
-        specifier: 2.2.0
-        version: 2.2.0(@biomejs/biome@2.5.15)
+        specifier: 2.3.1
+        version: 2.3.1(@biomejs/biome@2.5.15)
       '@types/jest':
         specifier: 30.0.0
         version: 30.0.0
@@ -1151,10 +1151,10 @@ packages:
   '@sinonjs/fake-timers@15.5.0':
     resolution: {integrity: sha512-i7HpIYIsUmdSTQbtBjs2b3VqMgDsVDWfzVPV3MuUrXVqJNZmzFB8YJeM9SPms2bGg5zg7HvKH31sPS1WoLLRFg==}
 
-  '@still-forest/biomejs-config@2.2.0':
-    resolution: {integrity: sha512-+KomUBvMv9ld/djnhGEATM/c19/3Ihfr+GcI1g6OsAbVVXDHnczj0Ig1CHhG3FHTN/qkcep3va2nke/g78+1Rw==}
+  '@still-forest/biomejs-config@2.3.1':
+    resolution: {integrity: sha512-s/iTtCyWNdECTnnwD2w05AcZTNgA7OtqTpMcKG4UgZ/qFhZM41XkZkLsv1zjTCM/p0R2DIu93ILJKTvmPrAMhQ==}
     peerDependencies:
-      '@biomejs/biome': ^2.3.2
+      '@biomejs/biome': ^2.6.2
 
   '@tsconfig/node10@1.0.14':
     resolution: {integrity: sha512-UzoEnKAHteIy/qT3dM0eyyviwfJzEDnrLKALKCvu0ToklMLgiDW5waEu/0Pl+6w4nBxGIaUskiFg7NzvQpPs0g==}
@@ -3639,7 +3639,7 @@ snapshots:
     dependencies:
       '@sinonjs/commons': 3.0.1
 
-  '@still-forest/biomejs-config@2.2.0(@biomejs/biome@2.5.15)':
+  '@still-forest/biomejs-config@2.3.1(@biomejs/biome@2.5.15)':
     dependencies:
       '@biomejs/biome': 2.5.15
 
